@@ -1,15 +1,15 @@
-# Breathe — Privacy Policy
+# Saans — Privacy Policy
 
-_Effective 2 November 2026_
+_Effective 2 November 2026, last updated 8 December 2026. Saans was called Breathe until December 2026; nothing else in this policy changed._
 
-Breathe is a guided breathing app. This policy explains what happens to your information when you
-use it. In short: **Breathe does not collect, transmit or share any personal data.** Everything the
-app records stays on your device. If you turn on Health Connect, Breathe also saves your sessions
+Saans is a guided breathing app. This policy explains what happens to your information when you
+use it. In short: **Saans does not collect, transmit or share any personal data.** Everything the
+app records stays on your device. If you turn on Health Connect, Saans also saves your sessions
 there, on your device, as described below.
 
 ## What the app stores on your device
 
-To show your progress and remember your preferences, Breathe saves the following in the app's
+To show your progress and remember your preferences, Saans saves the following in the app's
 private storage on your phone:
 
 - Your settings (sound, haptics, screen-awake, motion, guide style and session length)
@@ -18,58 +18,58 @@ private storage on your phone:
 - Your streak and the badges you have earned
 - Your daily reminder days and time, if you turn reminders on
 
-This information never leaves your device through Breathe. The app has no account, no server, no
+This information never leaves your device through Saans. The app has no account, no server, no
 analytics, no advertising and no crash-reporting services.
 
 ## Supporter purchase (Google Play version)
 
-The version of Breathe from Google Play can offer an optional one-time Supporter purchase. To sell
-it and check whether you own it, Breathe uses Google Play Billing, which connects to Google Play.
-This is the only reason the Google Play version has internet access. Breathe sends nothing of its
+The version of Saans from Google Play can offer an optional one-time Supporter purchase. To sell
+it and check whether you own it, Saans uses Google Play Billing, which connects to Google Play.
+This is the only reason the Google Play version has internet access. Saans sends nothing of its
 own to Google Play: no session log, settings or mood answers. Payment and your purchase history are
 handled by Google under [Google's privacy policy](https://policies.google.com/privacy), and the
 developer receives no personal information about you from the purchase.
 
 While it is in use, Google Play Billing also sends Google diagnostic reports about its own work:
 which billing requests ran, whether they succeeded and how long they took. Each report includes
-technical details: the phone's make and model, Android version, total memory, and Breathe's package
+technical details: the phone's make and model, Android version, total memory, and Saans's package
 name and version. They contain no account, name or contact details, and nothing about your
 breathing sessions. Google uses them to run and improve Play Billing. They go to Google, not to the
-developer, and Breathe can't read them. Play Billing gives apps no setting to turn them off.
+developer, and Saans can't read them. Play Billing gives apps no setting to turn them off.
 
-Breathe remembers on your device whether you own the Supporter purchase, so it keeps working
+Saans remembers on your device whether you own the Supporter purchase, so it keeps working
 offline. This is left out of backups: on a new phone, Google Play restores the purchase.
 
-The version of Breathe built from source or distributed through F-Droid has no purchases and no
+The version of Saans built from source or distributed through F-Droid has no purchases and no
 internet access.
 
 ## Backup and device transfer
 
-If you have turned on Android's backup, Android may include Breathe's stored data in your device
+If you have turned on Android's backup, Android may include Saans's stored data in your device
 backup (for example, to your Google account) and restore it when you set up a new phone. This is
-handled by Android under your device settings, not by Breathe, and the developer cannot access it.
+handled by Android under your device settings, not by Saans, and the developer cannot access it.
 You can turn backup off in your phone's settings.
 
 ## Health Connect
 
 Health Connect is Android's on-device store for health and fitness data. It is off until you turn
-on **Save to Health Connect** in Settings and allow Breathe to write mindfulness sessions. From
+on **Save to Health Connect** in Settings and allow Saans to write mindfulness sessions. From
 then on, each session you finish is saved to Health Connect with:
 
 - The type of session (breathing)
 - When it started and ended
 - The name of the breathing pattern, including a name you gave your own pattern
 
-Breathe only asks to write mindfulness sessions. It never reads any data from Health Connect, and
+Saans only asks to write mindfulness sessions. It never reads any data from Health Connect, and
 nothing it writes there is sent to the developer. Once a session is in Health Connect, apps you
 have allowed to read mindfulness data can read it, under Health Connect's own controls. Sessions
 from before you turned it on are not added.
 
-To stop, turn off **Save to Health Connect** in Breathe's Settings, or remove Breathe's permission
-in Health Connect. To delete sessions Breathe has saved there, use Health Connect's own data
-settings; clearing or uninstalling Breathe does not remove them.
+To stop, turn off **Save to Health Connect** in Saans's Settings, or remove Saans's permission
+in Health Connect. To delete sessions Saans has saved there, use Health Connect's own data
+settings; clearing or uninstalling Saans does not remove them.
 
-## Breathe on Wear OS
+## Saans on Wear OS
 
 The watch app works on its own: it doesn't sync with the phone, has no internet access and sends
 nothing anywhere. It remembers your last rhythm, level and length on the watch.
@@ -81,7 +81,7 @@ is off until you turn on **Heart rate** in the watch app. Only then does it ask 
 use the sensor (body sensors, or heart rate on newer watches), and it reads only while a reading is
 on screen, never in the background.
 
-Breathe keeps only the result: your heart rate before and after each of your last ten sessions,
+Saans keeps only the result: your heart rate before and after each of your last ten sessions,
 with the date, so it can show a short personal trend. These are kept in the watch app's private
 storage and never leave the watch. They are not synced to the phone, not written to Health Connect,
 not included in backups and not sent to the developer or anyone else. This is a personal trend, not
@@ -92,19 +92,19 @@ To delete the readings, clear the watch app's storage or uninstall it from the w
 
 ## Notifications
 
-If you turn on daily reminders, Breathe asks for permission to show notifications. Reminders are
-scheduled and shown entirely on your device. If you turn on screen-off sessions, Breathe asks the
+If you turn on daily reminders, Saans asks for permission to show notifications. Reminders are
+scheduled and shown entirely on your device. If you turn on screen-off sessions, Saans asks the
 same permission, so the notification for a running session can show the phase and a pause button.
 
 ## Do Not Disturb
 
-If you turn on Do Not Disturb during sessions, you allow Breathe Do Not Disturb access in your
-phone's settings. Breathe uses it only to switch Do Not Disturb on when a session starts and back off
+If you turn on Do Not Disturb during sessions, you allow Saans Do Not Disturb access in your
+phone's settings. Saans uses it only to switch Do Not Disturb on when a session starts and back off
 when it ends. It never reads your notifications.
 
 ## Spoken cues
 
-Spoken cues use the text-to-speech voice already on your phone. Breathe only asks it to say the
+Spoken cues use the text-to-speech voice already on your phone. Saans only asks it to say the
 names of the phases ("Breathe in", "Hold", "Breathe out"). Nothing you say or do is sent to it.
 
 ## Moods, courses and suggestions
@@ -114,24 +114,24 @@ are all worked out and kept on your phone. Nothing about how you feel is sent an
 
 ## Exporting and importing
 
-Breathe can save a copy of your practice (sessions, badges, moods, custom patterns, reminders,
+Saans can save a copy of your practice (sessions, badges, moods, custom patterns, reminders,
 breath-hold scores and settings) as a file in a place you pick, and read such a file back. The file
-goes only where you save it, and Breathe reads only the file you choose.
+goes only where you save it, and Saans reads only the file you choose.
 
 ## Sharing
 
-Breathe can open Android's share sheet so you can share your streak or a badge as a short text
+Saans can open Android's share sheet so you can share your streak or a badge as a short text
 message. Nothing is shared unless you choose an app and send it yourself, and the text goes only to
 the app you pick.
 
 ## Deleting your data
 
-You can delete everything Breathe has stored by clearing the app's storage (Settings → Apps →
-Breathe → Storage → Clear storage) or by uninstalling the app.
+You can delete everything Saans has stored by clearing the app's storage (Settings → Apps →
+Saans → Storage → Clear storage) or by uninstalling the app.
 
 ## Children
 
-Breathe does not collect personal information from anyone, including children.
+Saans does not collect personal information from anyone, including children.
 
 ## Changes to this policy
 
